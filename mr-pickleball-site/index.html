@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mr. Pickleball | Married to the game.</title>
+  <meta name="description" content="Mr. Pickleball makes accessible, stylish, high quality paddles and pickleballs for every player.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Montserrat Alternates (headings), Montserrat Light (menu/footer), Comfortaa (stand-in for Calder LC) -->
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600&family=Montserrat:wght@300;400;500&family=Montserrat+Alternates:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#about">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-bar">
+      <a class="logo" href="#" data-top aria-label="Mr. Pickleball, back to top">
+        <img src="assets/logo-small.png" alt="Mr. Pickleball">
+      </a>
+      <p class="tagline">Married to the game.</p>
+      <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- these two slide out from behind the green bar once the page scrolls -->
+    <nav class="header-nav" aria-label="Quick links">
+      <a href="#about"    style="--x:24.7">About Mr. Pickleball</a>
+      <a href="#products" style="--x:49.3">Products</a>
+      <a href="#social"   style="--x:70.8">Social Media</a>
+    </nav>
+    <div class="header-strip" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <!-- ============ HERO / ABOUT ============ -->
+    <section class="hero" id="about">
+      <div class="face-ball" aria-hidden="true">
+        <div class="face-spin" id="faceSpin">
+          <img id="faceImg" src="assets/faces/face-1.png" alt="">
+        </div>
+      </div>
+
+      <div class="hero-copy">
+        <img class="hero-logo" src="assets/logo-large.png" alt="Mr. Pickleball">
+        <h1>Here at Mr. Pickleball, we’re<br>married to the game</h1>
+        <p>Our products are designed to be<br>accessible, stylish, and high quality.</p>
+        <p>No matter the player or the style,<br>we’re designing to make<br>you the big dill.</p>
+      </div>
+
+      <img class="deco" src="assets/balls/ball-lime.png" alt="" aria-hidden="true" style="--x:875;--y:125;--sz:193">
+      <img class="deco deco-r" src="assets/balls/ball-lime.png" alt="" aria-hidden="true" style="--x:2425;--y:810;--sz:230;--d:-2s">
+    </section>
+
+    <!-- ============ PRODUCTS ============ -->
+    <section class="products" id="products">
+      <svg class="wave wave-top" viewBox="0 0 2576 720" preserveAspectRatio="none" aria-hidden="true">
+        <path class="fill-purple" d="M0 0H2576V610C2500 600 2430 540 2380 480C2310 380 2260 300 2200 235C2140 175 2060 170 1960 205C1800 260 1650 340 1500 430C1350 520 1250 620 1130 680C1050 715 975 718 900 690C820 655 760 590 700 530C600 430 480 350 360 300C240 255 120 235 0 237Z"/>
+      </svg>
+
+      <img class="deco" src="assets/balls/ball-lime.png"   alt="" aria-hidden="true" style="--x:1283;--y:5;--sz:277">
+      <img class="deco" src="assets/balls/ball-purple.png" alt="" aria-hidden="true" style="--x:1830;--y:300;--sz:315;--d:-3s">
+
+      <h2 class="section-title">Our Products</h2>
+
+      <div class="product-row">
+        <button class="product-card" type="button" data-open="paddles" aria-label="Shop paddles">
+          <span class="pc-photo"><img src="assets/products/card-paddles.jpg" alt=""></span>
+          <span class="pc-text"><span class="pc-shop">Shop</span><span class="pc-name">Paddles</span></span>
+        </button>
+
+        <button class="product-card" type="button" data-open="pickleballs" aria-label="Shop pickleballs">
+          <span class="pc-photo"><img src="assets/products/card-pickleballs.jpg" alt=""></span>
+          <span class="pc-text"><span class="pc-shop">Shop</span><span class="pc-name">Pickleballs</span></span>
+        </button>
+      </div>
+
+      <img class="deco" src="assets/balls/ball-purple.png" alt="" aria-hidden="true" style="--x:-202;--y:1003;--sz:471;--d:-1s">
+      <img class="deco" src="assets/balls/ball-purple.png" alt="" aria-hidden="true" style="--x:2043;--y:1809;--sz:387;--d:-4s">
+      <img class="deco" src="assets/balls/ball-lime.png"   alt="" aria-hidden="true" style="--x:1756;--y:2499;--sz:270;--d:-5s">
+
+      <svg class="wave wave-bottom" viewBox="0 0 2576 681" preserveAspectRatio="none" aria-hidden="true">
+        <path class="fill-light"  d="M0 330C100 320 250 260 400 180C550 100 650 10 760 15C880 20 950 60 1050 110C1200 185 1350 290 1480 300C1580 305 1650 270 1800 150C1900 70 1990 35 2060 38C2170 42 2260 100 2380 180C2460 235 2520 270 2576 290V681H0Z"/>
+        <path class="fill-green"  transform="translate(0 62)"  d="M0 330C100 320 250 260 400 180C550 100 650 10 760 15C880 20 950 60 1050 110C1200 185 1350 290 1480 300C1580 305 1650 270 1800 150C1900 70 1990 35 2060 38C2170 42 2260 100 2380 180C2460 235 2520 270 2576 290V681H0Z"/>
+        <path class="fill-purple" transform="translate(0 124)" d="M0 330C100 320 250 260 400 180C550 100 650 10 760 15C880 20 950 60 1050 110C1200 185 1350 290 1480 300C1580 305 1650 270 1800 150C1900 70 1990 35 2060 38C2170 42 2260 100 2380 180C2460 235 2520 270 2576 290V681H0Z"/>
+      </svg>
+    </section>
+
+    <!-- ============ SOCIAL MEDIA ============ -->
+    <section class="social" id="social">
+      <img class="blob" src="assets/ui/social-blob.png" alt="" aria-hidden="true">
+
+      <h2 class="social-title">Follow us on Social Media!</h2>
+
+      <!-- Concept brand: no real account yet. To link a real Instagram, change this <div> back to <a href="URL" target="_blank" rel="noopener">. -->
+      <div class="avatar-link">
+        <span class="avatar"><img src="assets/ball-avatar.png" alt="Mr. Pickleball winking"></span>
+        <span class="handle">@mrpickleball</span>
+      </div>
+
+      <!-- TODO: if the court photos in these posts are stock images, add a photo credit line here. -->
+      <div class="gallery" role="region" aria-roledescription="carousel" aria-label="Mr. Pickleball photos">
+        <div class="gallery-track" id="galleryTrack">
+          <figure class="gallery-slide"><img src="assets/social/social-1.jpg" alt="Mr. Pickleball waving beside a pickleball wearing a wedding veil" loading="lazy"></figure>
+          <figure class="gallery-slide"><img src="assets/social/social-2.jpg" alt="A startled Mr. Pickleball hanging on to the net" loading="lazy"></figure>
+          <figure class="gallery-slide"><img src="assets/social/social-3.jpg" alt="Mr. Pickleball napping against a net post next to two paddles" loading="lazy"></figure>
+          <figure class="gallery-slide"><img src="assets/social/social-4.jpg" alt="Mr. Pickleball being gripped by a player, looking unimpressed" loading="lazy"></figure>
+        </div>
+        <div class="gallery-dots" id="galleryDots"></div>
+      </div>
+
+      <img class="deco deco-s" src="assets/balls/ball-lime.png" alt="" aria-hidden="true" style="--x:512;--y:1090;--sz:268;--d:-2s">
+      <img class="deco deco-s deco-l" src="assets/balls/ball-lime.png" alt="" aria-hidden="true" style="--x:-55;--y:-40;--sz:150;--d:-4s">
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer" id="siteFooter">
+    <div class="footer-strip" aria-hidden="true"></div>
+    <div class="footer-contact">Contact Us</div>
+    <div class="footer-main">
+      <a class="logo" href="#" data-top aria-label="Mr. Pickleball, back to top">
+        <img src="assets/logo-small.png" alt="Mr. Pickleball">
+      </a>
+      <span class="footer-email">contact@mrpickleball.com</span>
+      <div class="footer-icons">
+        <!-- Concept brand: no real accounts yet. To link real ones, change each <span> to <a href="URL" target="_blank" rel="noopener">. -->
+        <span class="soc" role="img" aria-label="Instagram"><img src="assets/ui/instagram.png" alt=""></span>
+        <span class="soc" role="img" aria-label="Facebook"><img src="assets/ui/facebook.png" alt=""></span>
+      </div>
+    </div>
+    <p class="concept-note">Mr. Pickleball is a fictional brand, a student concept by Alyssa Jacoby. <a href="../projects/mr-pickleball.html">See the case study</a> or <a href="../index.html">visit my portfolio</a>.</p>
+  </footer>
+
+  <!-- ============ OVERLAYS ============ -->
+  <div class="scrim" id="scrim"></div>
+
+  <!-- Hamburger menu -->
+  <aside class="menu" id="menu" aria-hidden="true" aria-label="Menu">
+    <button class="menu-close" id="menuClose" type="button" aria-label="Close menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg>
+    </button>
+    <nav class="menu-links">
+      <a href="#about">About Mr. Pickleball</a>
+      <a href="#products">Products</a>
+      <a href="#social">Social Media</a>
+      <a href="#cart" data-cart-link id="menuCartLink">Cart</a>
+    </nav>
+  </aside>
+
+  <!-- Product modal (filled in by JS for whichever product is clicked).
+       Everything inside is positioned as a % of the card width, so it scales exactly like the mockups. -->
+  <div class="modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+    <div class="pm-card" id="pmCard" data-product="paddles">
+      <button class="modal-close" type="button" data-close aria-label="Close">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg>
+      </button>
+
+      <div class="pm-frame" aria-hidden="true"></div>
+      <div class="pm-photo zoomable" id="pmPhoto" data-theme="green">
+        <img id="pmImg" src="" alt="">
+        <span class="pm-label" id="pmLabel"></span>
+        <div class="pm-arrows">
+          <button type="button" id="pmPrev" aria-label="Previous photo"><img src="assets/ui/arrow-left.png" alt=""></button>
+          <button type="button" id="pmNext" aria-label="Next photo"><img src="assets/ui/arrow-right.png" alt=""></button>
+        </div>
+      </div>
+      <h2 class="pm-title" id="pmTitle">Paddles</h2>
+
+      <div class="pm-info">
+        <div class="pm-blob" aria-hidden="true"></div>
+        <ul class="pm-features" id="pmFeatures"></ul>
+        <p class="pm-blurb" id="pmBlurb"></p>
+        <span class="pm-price" id="pmPrice"></span>
+        <button class="pm-add" id="pmAdd" type="button" aria-label="Add to cart"><img src="assets/cart-icon.png" alt=""></button>
+      </div>
+
+      <div class="pm-tabs" id="pmTabs" role="group" aria-label="Choose a style"></div>
+    </div>
+  </div>
+
+  <!-- Cart + checkout screen -->
+  <section class="cart-screen" id="cartScreen" role="dialog" aria-modal="true" aria-label="Your cart" aria-hidden="true">
+    <button class="cart-back" id="cartBack" type="button">&larr; Keep shopping</button>
+
+    <div class="cart-layout">
+      <div class="cart-left">
+        <h2 class="cart-title">Your Cart</h2>
+        <div class="cart-icon" aria-hidden="true"><img src="assets/cart-icon.png" alt=""></div>
+      </div>
+
+      <div class="cart-panel">
+        <img class="cart-face" src="assets/faces/face-1.png" alt="">
+
+        <h3 class="cart-heading">Your Items:</h3>
+        <ul class="cart-items" id="cartItems"></ul>
+
+        <dl class="cart-totals" id="cartTotals">
+          <div><dt>Subtotal</dt><dd id="totSub">$0.00</dd></div>
+          <div><dt>Shipping</dt><dd>Free</dd></div>
+          <div class="grand"><dt>Total</dt><dd id="totAll">$0.00</dd></div>
+        </dl>
+
+        <p class="cart-msg" id="cartMsg" role="alert"></p>
+
+        <!-- Step 1: billing -->
+        <form class="co-form" id="billingForm" novalidate>
+          <div class="co-row"><input class="pill-input w-lg" name="cardName" placeholder="Name on card" autocomplete="cc-name" required></div>
+          <div class="co-row"><input class="pill-input w-lg" name="cardNumber" placeholder="Card Numbers" inputmode="numeric" autocomplete="cc-number" required></div>
+          <div class="co-row">
+            <input class="pill-input w-sm" name="exp" placeholder="Exp Date" inputmode="numeric" autocomplete="cc-exp" required>
+            <input class="pill-input w-sm" name="cvv" placeholder="CVV" inputmode="numeric" autocomplete="cc-csc" required>
+          </div>
+          <div class="co-row"><input class="pill-input w-md" name="billAddress" placeholder="Billing Address" autocomplete="street-address" required></div>
+          <div class="co-row co-row-end">
+            <input class="pill-input w-city" name="billCity" placeholder="City" autocomplete="address-level2" required>
+            <input class="pill-input w-sm" name="billZip" placeholder="Zip Code" inputmode="numeric" autocomplete="postal-code" required>
+            <button class="pill-btn push" type="submit">Next</button>
+          </div>
+        </form>
+
+        <!-- Step 2: delivery -->
+        <form class="co-form" id="deliveryForm" novalidate hidden>
+          <div class="co-row">
+            <input class="pill-input w-md" name="delAddress" placeholder="Delivery Address" autocomplete="shipping street-address" required>
+            <button class="pill-btn" type="button" id="sameBtn">Same as Billing Address</button>
+          </div>
+          <div class="co-row"><input class="pill-input w-md" name="delName" placeholder="Name" autocomplete="shipping name" required></div>
+          <div class="co-row co-row-end">
+            <input class="pill-input w-city" name="delCity" placeholder="City" autocomplete="shipping address-level2" required>
+            <input class="pill-input w-sm" name="delZip" placeholder="Zip Code" inputmode="numeric" autocomplete="shipping postal-code" required>
+            <button class="pill-btn push" type="submit">Finish</button>
+          </div>
+        </form>
+
+        <p class="proto-note">Prototype checkout. Click any box to fill in sample details. Nothing is charged, so please don’t enter a real card number.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Thank you -->
+  <div class="modal thanks" id="thanksModal" role="dialog" aria-modal="true" aria-labelledby="thanksTitle">
+    <div class="thanks-card">
+      <p class="thanks-title" id="thanksTitle">Purchase Successful!</p>
+      <p class="thanks-copy">Thank you for shopping with<br>Mr. Pickleball</p>
+      <button class="thanks-back" id="thanksBack" type="button">Back</button>
+    </div>
+  </div>
+
+  <!-- "Added to cart" confirmation -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span id="toastText"></span>
+    <button type="button" id="toastCart">View cart</button>
+  </div>
+
+  <script src="js/zoom-masks.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

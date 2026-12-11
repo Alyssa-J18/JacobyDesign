@@ -4,564 +4,70 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Alyssa Jacoby | Graphic Designer</title>
-  <meta name="description" content="Alyssa Jacoby is a Pittsburgh graphic designer graduating from the University of Pittsburgh in December 2026 and looking for sports design internships. See logos, social campaigns, brand systems, and layouts.">
+  <meta name="description" content="Alyssa Jacoby is a Pittsburgh graphic designer graduating from the University of Pittsburgh in December 2026. See logos, brand identities, social campaigns, and sports design.">
   <meta property="og:title" content="Alyssa Jacoby | Graphic Designer">
-  <meta property="og:description" content="Logos, social campaigns, brand systems, and layouts. Looking for sports design internships starting January 2027.">
+  <meta property="og:description" content="Logos, brand identities, social campaigns, and sports design.">
   <meta property="og:type" content="website">
-  <link rel="icon" type="image/x-icon" href="JacobyDesignIcon.png">
+  <link rel="icon" type="image/png" href="JacobyDesignIcon.png">
+
+  <!-- Montserrat Alternates Light (body). Fredoka is only a stand-in until Sausage is installed (see style.css). -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Montserrat+Alternates:wght@300;400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="top">
 
-  <!-- HEADER / LOGO -->
+  <!-- HEADER -->
   <header class="site-header">
-    <a href="#top" class="logo">
-      <img src="JacobyDesignLogoWhite.png" alt="Jacoby Design logo">
+    <a class="logo" href="#top" aria-label="Jacoby Design, back to top">
+      <img src="images/jd-logo.png" alt="">
     </a>
     <nav aria-label="Main">
       <a href="#about">About</a>
-      <a href="#sports">Sports</a>
-      <a href="#brand">Brand</a>
-      <a href="#ux">UX</a>
-      <a href="Alyssa_Jacoby_Resume.pdf" target="_blank" rel="noopener">Resume</a>
-      <a href="#contact">Contact</a>
     </nav>
   </header>
 
-  <main id="top">
+  <main class="stage">
 
-    <!-- ABOUT -->
-    <section id="about" class="section about">
-      <img class="headshot" src="Headshot.JPG" alt="Photo of a smiling woman with blonde hair, brown eyes, and a black shirt.">
-      <div class="about-text">
-        <h1>Hi, I'm Alyssa Jacoby.</h1>
-        <p class="lead">I'm a graphic designer finishing my degree at the University of Pittsburgh in December 2026, and I'm looking for a graphic design internship starting in January.</p>
-        <p>This summer I designed three social campaigns at Blender Inc., and I created the 25th anniversary logo for the Pittsburgh Sports League. I work in Photoshop, Illustrator, InDesign, After Effects, Figma, and Canva.</p>
+    <!-- ABOUT / HERO -->
+    <section id="about" class="hero">
+      <img class="hero-photo" src="images/hero-photo.webp" width="1800" height="1547"
+           alt="Black and white photo of Alyssa holding a camera up to her face, framed in orange and wrapped in colorful squiggles.">
+      <div class="hero-text">
+        <h1>Hi, I&rsquo;m Alyssa Jacoby</h1>
+        <p>I&rsquo;m a graphic designer finishing my degree at the University of Pittsburgh in December 2026, and I&rsquo;m looking for graphic design internships this summer.</p>
+        <p>This past year I designed three social campaigns at Blender Inc., and I created the 25th anniversary logo for the Pittsburgh Sports League. I work in Photoshop, Illustrator, InDesign, After Effects, Figma, and Canva.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#sports">See my work</a>
-          <a class="btn" href="Alyssa_Jacoby_Resume.pdf" target="_blank" rel="noopener">Download resume</a>
-          <a class="btn" href="mailto:ajacoby1118@gmail.com">Email me</a>
+          <a class="pill pill-green" data-link="My Resume" href="Alyssa_Jacoby_Resume.pdf" target="_blank" rel="noopener">My Resume</a>
+          <a class="pill pill-green" data-link="Email Me" href="mailto:jacobydsgn@gmail.com">Email Me</a>
         </div>
       </div>
     </section>
 
-    <!-- SPORTS DESIGN -->
-    <section id="sports" class="section">
-      <h2>Sports design</h2>
-      <div class="grid grid-2">
+    <!-- WORK GRID -->
+    <section id="work" class="work" aria-label="Selected work">
+      <!-- Background squiggles. Positions live in style.css (.squiggle-a / .squiggle-b) -->
+      <img class="squiggle squiggle-a" src="images/squiggle-orange-blue.webp" alt="">
+      <img class="squiggle squiggle-b" src="images/squiggle-red-green.webp" alt="">
 
-        <a class="card c-blue" href="#project-personal">
-          <img src="PSL 25 Anv Logo Black.png" alt="Pittsburgh Sports League 25th anniversary logo">
-          <span class="card-title">Pittsburgh Sports League 25th Anniversary Logo<span class="card-sub">Paid client work. The logo was printed on league shirts.</span></span>
-        </a>
-        <a class="card c-coral" href="#class-3">
-          <img src="Pitt Deck01.jpg" alt="Pitt Football design deck thumbnail">
-          <span class="card-title">Pitt Football Design Deck<span class="card-sub">Class project: season art direction and style guide.</span></span>
-        </a>
-        <a class="card c-yellow" href="#class-2">
-          <img src="Pitt Social Media Post.png" alt="Pitt Basketball social media post thumbnail">
-          <span class="card-title">Pitt Basketball Social Media Post<span class="card-sub">Class project: halftone promo graphic.</span></span>
-        </a>
-        <a class="card c-teal" href="#class-1">
-          <img src="Bills 1.png" alt="Buffalo Bills magazine spread thumbnail">
-          <span class="card-title">Buffalo Bills Magazine Spread<span class="card-sub">Class project: multi-page editorial layout.</span></span>
-        </a>
+      <ul class="tiles" id="tiles"></ul>
+      <noscript><p>Please turn on JavaScript to see my projects, or <a href="mailto:jacobydsgn@gmail.com">email me</a>.</p></noscript>
 
-        <!-- COMING SOON: add new sports pieces (gameday graphics, score cards, schedule releases,
-             player spotlights, templates) here. Copy a card above, point its href at a new modal
-             id, and put it FIRST so it's the first thing people see. -->
-
-      </div>
+      <a class="pill pill-blue back-top" href="#top">Back to Top</a>
     </section>
-
-    <!-- BRAND & AGENCY WORK -->
-    <section id="brand" class="section">
-      <h2>Brand and agency work</h2>
-      <div class="grid grid-3">
-
-        <a class="card c-coral" href="#project-internship">
-          <img src="blenderlogo.png" alt="Blender Inc. logo">
-          <span class="card-title">Blender Inc. Internship<span class="card-sub">Three social campaigns, a story video, and a client template.</span></span>
-        </a>
-        <a class="card c-teal" href="#class-7">
-          <img src="Mr.P Green.png" alt="Mr. Pickleball thumbnail">
-          <span class="card-title">Capstone: Mr. Pickleball<span class="card-sub">A full brand identity and packaging, built from scratch.</span></span>
-        </a>
-        <a class="card c-yellow" href="#class-6">
-          <img src="PittPunkPost.png" alt="The Oakland Underground Battle of the Bands thumbnail">
-          <span class="card-title">The Oakland Underground Battle of the Bands<span class="card-sub">Class project: poster, social post, and pitch for a campus event.</span></span>
-        </a>
-      </div>
-    </section>
-
-    <!-- UX & DIGITAL -->
-    <section id="ux" class="section">
-      <h2>UX and digital</h2>
-      <div class="grid grid-2">
-
-        <a class="card c-teal" href="#class-5">
-          <img src="PPThumb.png" alt="Pitt Plugged music app thumbnail">
-          <span class="card-title">Pitt Plugged: A Campus-Based Music App<span class="card-sub">Group project: app design, user testing, and project management.</span></span>
-        </a>
-        <a class="card c-blue" href="#class-4">
-          <img src="AFV1.png" alt="AFV Travel Agency website thumbnail">
-          <span class="card-title">AFV Travel Agency Website<span class="card-sub">Group project: I built the database behind the site.</span></span>
-        </a>
-      </div>
-    </section>
-
   </main>
 
-  <!-- FOOTER / CONTACT -->
-  <footer id="contact" class="site-footer">
-    <h2>Get in touch</h2>
-    <p class="footer-lead">I graduate in December 2026 and I'm available for internships starting in January 2027.</p>
-    <p><a href="mailto:ajacoby1118@gmail.com">ajacoby1118@gmail.com</a></p>
-    <p>(412) 694-6981</p>
-    <p>
-      <a href="Alyssa_Jacoby_Resume.pdf" target="_blank" rel="noopener">Resume</a> |
-      <a href="https://www.linkedin.com/in/alyssajacoby/">LinkedIn</a> |
-      <a href="https://app.joinhandshake.com/profiles/n8m8ud">Handshake</a> |
-      <a href="https://www.teamworkonline.com/business_cards/f2cfbeacdad5f1b8">Teamwork Online</a>
-    </p>
+  <!-- FOOTER -->
+  <footer class="site-footer" id="contact">
+    <a class="logo" href="#top" aria-label="Jacoby Design, back to top">
+      <img src="images/jd-logo.png" alt="">
+    </a>
+    <ul class="footer-links"></ul>
   </footer>
 
-
-  <!-- ==================== MODALS ==================== -->
-
-  <!-- INTERNSHIP -->
-  <div class="modal" id="project-internship">
-    <a class="backdrop" href="#brand" aria-label="Close"></a>
-    <article class="modal-box">
-      <a class="close" href="#brand" aria-label="Close">&times;</a>
-
-      <h3>Blender Inc. Summer Internship 2026</h3>
-      <dl class="meta">
-        <dt>Role</dt><dd>Graphic design intern, June to August 2026</dd>
-        <dt>Tools</dt><dd>Canva, InDesign, Illustrator, After Effects</dd>
-        <dt>Clients</dt><dd>Get the Lead Out Pittsburgh, Staunton Farm Foundation, Blender Inc.</dd>
-      </dl>
-      <p>My 2026 summer internship was with the marketing agency Blender Inc.</p>
-      <p>Over the course of my internship I created three social media series of three posts each: two for their clients and one for Blender Inc. itself.</p>
-
-      <!-- PROJECT 1 -->
-      <section class="project p-coral">
-        <h4>Get the Lead Out Pittsburgh</h4>
-        <p>This social series for Get the Lead Out Pittsburgh was made for their 2026 National Lead Poisoning Awareness Week info series.</p>
-        <p>The process began with deciding on a theme, then implementing the design while incorporating facts from their website to cover the topics of “Get Your Home Tested,” “Get Your Child Tested,” and "Get the Facts.”</p>
-        <p>An additional Instagram story video was created from drone footage I filmed myself and was edited in Adobe After Effects.</p>
-        <p>Each post was adapted to work in Instagram's square, 3:4, and story formats.</p>
-        <p>This project used Canva as its main design application.</p>
-
-        <div class="gallery">
-          <input type="radio" name="gallery-gtlo" id="gtlo-1" checked aria-label="Image 1">
-          <input type="radio" name="gallery-gtlo" id="gtlo-2" aria-label="Image 2">
-          <input type="radio" name="gallery-gtlo" id="gtlo-3" aria-label="Image 3">
-          <input type="radio" name="gallery-gtlo" id="gtlo-4" aria-label="Image 4">
-          <input type="radio" name="gallery-gtlo" id="gtlo-5" aria-label="Image 5">
-          <input type="radio" name="gallery-gtlo" id="gtlo-6" aria-label="Image 6">
-          <input type="radio" name="gallery-gtlo" id="gtlo-7" aria-label="Image 7">
-          <input type="radio" name="gallery-gtlo" id="gtlo-8" aria-label="Image 8">
-          <input type="radio" name="gallery-gtlo" id="gtlo-9" aria-label="Image 9">
-          <input type="radio" name="gallery-gtlo" id="gtlo-10" aria-label="Image 10">
-          <input type="radio" name="gallery-gtlo" id="gtlo-11" aria-label="Image 11">
-
-          <div class="gallery-view">
-            <img src="GYHT1.png" alt="Get Your Home Tested post 1">
-            <img src="GYHT2.png" alt="Get Your Home Tested post 2">
-            <img src="GYHT3.png" alt="Get Your Home Tested post 3">
-            <img src="GYHT4.png" alt="Get Your Home Tested post 4">
-            <img src="GTF1.png" alt="Get the Facts post 1">
-            <img src="GTF2.png" alt="Get the Facts post 2">
-            <img src="GTF3.png" alt="Get the Facts post 3">
-            <img src="GTF4.png" alt="Get the Facts post 4">
-            <img src="GYTC1.png" alt="Get Your Child Tested post 1">
-            <img src="GYTC2.png" alt="Get Your Child Tested post 2">
-            <img src="GYTC3.png" alt="Get Your Child Tested post 3">
-          </div>
-
-          <div class="gallery-thumbs">
-            <label for="gtlo-1"><img src="GYHT1.png" alt=""></label>
-            <label for="gtlo-2"><img src="GYHT2.png" alt=""></label>
-            <label for="gtlo-3"><img src="GYHT3.png" alt=""></label>
-            <label for="gtlo-4"><img src="GYHT4.png" alt=""></label>
-            <label for="gtlo-5"><img src="GTF1.png" alt=""></label>
-            <label for="gtlo-6"><img src="GTF2.png" alt=""></label>
-            <label for="gtlo-7"><img src="GTF3.png" alt=""></label>
-            <label for="gtlo-8"><img src="GTF4.png" alt=""></label>
-            <label for="gtlo-9"><img src="GYTC1.png" alt=""></label>
-            <label for="gtlo-10"><img src="GYTC2.png" alt=""></label>
-            <label for="gtlo-11"><img src="GYTC3.png" alt=""></label>
-          </div>
-        </div>
-
-        <h5>Get the Facts Story Video</h5>
-        <video controls playsinline preload="metadata" poster="GTLOThumb.png">
-          <source src="GYCTVid.mp4" type="video/mp4">
-          Your browser doesn't support video playback.
-        </video>
-      </section>
-
-      <!-- PROJECT 2 -->
-      <section class="project p-blue">
-        <h4>Staunton Farm Foundation</h4>
-        <p>For my second project, I created a social series for the Staunton Farm Foundation promoting Suicide Prevention Awareness Month.</p>
-        <p>This process involved designing a single post in three distinct styles. After meeting with my mentor, we chose one, and that style was used to create the other two posts.</p>
-        <p>I also wrote the copy that accompanied these posts.</p>
-        <p>This project used Adobe InDesign as its main design application.</p>
-
-        <div class="gallery">
-          <input type="radio" name="gallery-staunton" id="staunton-1" checked aria-label="Image 1">
-          <input type="radio" name="gallery-staunton" id="staunton-2" aria-label="Image 2">
-          <input type="radio" name="gallery-staunton" id="staunton-3" aria-label="Image 3">
-
-          <div class="gallery-view">
-            <img src="SFF1.jpg" alt="Staunton Farm Foundation post 1">
-            <img src="SFF2.jpg" alt="Staunton Farm Foundation post 2">
-            <img src="SFF3.jpg" alt="Staunton Farm Foundation post 3">
-          </div>
-
-          <div class="gallery-thumbs">
-            <label for="staunton-1"><img src="SFF1.jpg" alt=""></label>
-            <label for="staunton-2"><img src="SFF2.jpg" alt=""></label>
-            <label for="staunton-3"><img src="SFF3.jpg" alt=""></label>
-          </div>
-        </div>
-      </section>
-
-      <!-- PROJECT 3 -->
-      <section class="project p-teal">
-        <h4>Blender Inc.</h4>
-        <p>For my final social series for my internship, I created a client spotlight template for Blender Inc. to highlight their clients.</p>
-        <p>This process began with bouncing ideas back and forth with my mentor and our team. I then created a few design ideas for them to choose from, and two different styles were made for this spotlight theme. I was also tasked with creating a post schedule, which involved researching their clients and choosing the best month to highlight each.</p>
-        <p>This project used Adobe Illustrator and InDesign as its main design applications.</p>
-
-        <div class="gallery">
-          <input type="radio" name="gallery-spotlight" id="spotlight-1" checked aria-label="Image 1">
-          <input type="radio" name="gallery-spotlight" id="spotlight-2" aria-label="Image 2">
-
-          <div class="gallery-view">
-            <img src="Blender Lamp.png" alt="Blender Inc. client spotlight template">
-            <img src="BlenderPost.png" alt="Blender Inc. client spotlight example post">
-          </div>
-
-          <div class="gallery-thumbs">
-            <label for="spotlight-1"><img src="Blender Lamp.png" alt=""></label>
-            <label for="spotlight-2"><img src="BlenderPost.png" alt=""></label>
-          </div>
-        </div>
-      </section>
-
-    </article>
-  </div>
-
-  <!-- PERSONAL PROJECT -->
-  <div class="modal" id="project-personal">
-    <a class="backdrop" href="#sports" aria-label="Close"></a>
-    <article class="modal-box">
-      <a class="close" href="#sports" aria-label="Close">&times;</a>
-      <h3>Pittsburgh Sports League 25th Anniversary Logo</h3>
-      <dl class="meta">
-        <dt>Role</dt><dd>Freelance graphic designer, paid commission</dd>
-        <dt>Tools</dt><dd>Photoshop</dd>
-        <dt>Result</dt><dd>Logo printed on league shirts; merchandise in progress</dd>
-      </dl>
-      <p>For their 25th anniversary season, the Pittsburgh Sports League reached out to me to design a new 25th anniversary logo for them.</p>
-      <p>This process involved looking at their old logos and coming up with a new design that highlighted Pittsburgh and PSL at the same time. Multiple mockups were made and sent to the client, who chose between a few and asked for revisions. Eventually, the final design was chosen and printed onto shirts for their sports leagues to wear on game nights.</p>
-      <p>I am also currently working with PSL to design merchandise.</p>
-
-      <div class="gallery gallery-fill">
-        <input type="radio" name="gallery-psl" id="psl-1" checked aria-label="Image 1">
-        <input type="radio" name="gallery-psl" id="psl-2" aria-label="Image 2">
-        <input type="radio" name="gallery-psl" id="psl-3" aria-label="Image 3">
-        <input type="radio" name="gallery-psl" id="psl-4" aria-label="Image 4">
-        <input type="radio" name="gallery-psl" id="psl-5" aria-label="Image 5">
-        <input type="radio" name="gallery-psl" id="psl-6" aria-label="Image 6">
-
-        <div class="gallery-view">
-          <img src="PSL 25 Anv Logo Final.png" alt="Final Pittsburgh Sports League 25th anniversary logo">
-          <img src="Mock Up 1.png" alt="PSL anniversary logo mockup 1">
-          <img src="Mock Up 2.png" alt="PSL anniversary logo mockup 2">
-          <img src="Mock Up 4.png" alt="PSL anniversary logo mockup 4">
-          <img src="Mock Up 5.png" alt="PSL anniversary logo mockup 5">
-          <img src="Unused PSL.png" alt="Unused PSL anniversary logo concept">
-        </div>
-
-        <div class="gallery-thumbs">
-          <label for="psl-1"><img src="PSL 25 Anv Logo Final.png" alt=""></label>
-          <label for="psl-2"><img src="Mock Up 1.png" alt=""></label>
-          <label for="psl-3"><img src="Mock Up 2.png" alt=""></label>
-          <label for="psl-4"><img src="Mock Up 4.png" alt=""></label>
-          <label for="psl-5"><img src="Mock Up 5.png" alt=""></label>
-          <label for="psl-6"><img src="Unused PSL.png" alt=""></label>
-        </div>
-      </div>
-    </article>
-  </div>
-
-  <!-- CLASS 1 -->
-  <div class="modal" id="class-1">
-    <a class="backdrop" href="#sports" aria-label="Close"></a>
-    <article class="modal-box">
-      <a class="close" href="#sports" aria-label="Close">&times;</a>
-      <h3>Buffalo Bills Magazine Spread</h3>
-      <dl class="meta">
-        <dt>Course</dt><dd>Integrating Writing and Design, University of Pittsburgh</dd>
-        <dt>Role</dt><dd>Designer</dd>
-        <dt>Tools</dt><dd>InDesign</dd>
-      </dl>
-      <p>In my Integrating Writing and Design class at the University of Pittsburgh, we were tasked with creating a magazine spread focusing on hierarchy, word placement, and multi-page layouts.</p>
-      <p>I chose to create a Buffalo Bills-inspired magazine spread for this project. My goals were to highlight the use of Bills-themed colors and imagery while creating a visually interesting page spread.</p>
-      <img src="Bills 1.png" alt="Buffalo Bills magazine spread, page 1">
-      <img src="Bills 2.png" alt="Buffalo Bills magazine spread, page 2">
-    </article>
-  </div>
-
-  <!-- CLASS 2 -->
-  <div class="modal" id="class-2">
-    <a class="backdrop" href="#sports" aria-label="Close"></a>
-    <article class="modal-box">
-      <a class="close" href="#sports" aria-label="Close">&times;</a>
-      <h3>Pitt Basketball Social Media Post</h3>
-      <dl class="meta">
-        <dt>Course</dt><dd>Integrating Writing and Design, University of Pittsburgh</dd>
-        <dt>Role</dt><dd>Designer</dd>
-        <dt>Tools</dt><dd>InDesign</dd>
-      </dl>
-      <p>In my Integrating Writing and Design class at the University of Pittsburgh, we were tasked with creating a social media post focusing on a Pitt event or club to emphasize the use of color.</p>
-      <p>For this assignment I chose to create a promotional post for the men’s Pitt Basketball team. To illustrate color usage, I went with a halftone appearance, focusing on making certain sections of the layout pop with different colors and shades.</p>
-      <img src="Pitt Social Media Post.png" alt="Pitt Basketball social media post">
-    </article>
-  </div>
-
-  <!-- CLASS 3 -->
-  <div class="modal" id="class-3">
-    <a class="backdrop" href="#sports" aria-label="Close"></a>
-    <article class="modal-box">
-      <a class="close" href="#sports" aria-label="Close">&times;</a>
-      <h3>Pitt Football Design Deck</h3>
-      <dl class="meta">
-        <dt>Course</dt><dd>Integrating Writing and Design, University of Pittsburgh</dd>
-        <dt>Role</dt><dd>Designer</dd>
-        <dt>Tools</dt><dd>InDesign</dd>
-      </dl>
-      <p>For my final project in my Integrating Writing and Design class at the University of Pittsburgh, I chose to create a pitch deck for the Pitt Football team breaking down a new visual theme which I called “Breakthrough.”</p>
-      <p>This project allowed me to study how the University of Pittsburgh creates its own visual style guides, and I followed their trends and themes to create my own. I created three visual asset examples to showcase how the “Breakthrough” theme should look and feel. I also curated specific overlays and inclusions that fit my theme to serve as assets.</p>
-
-      <div class="gallery">
-        <input type="radio" name="gallery-3" id="g3-1" checked aria-label="Image 1">
-        <input type="radio" name="gallery-3" id="g3-2" aria-label="Image 2">
-        <input type="radio" name="gallery-3" id="g3-3" aria-label="Image 3">
-        <input type="radio" name="gallery-3" id="g3-4" aria-label="Image 4">
-        <input type="radio" name="gallery-3" id="g3-5" aria-label="Image 5">
-        <input type="radio" name="gallery-3" id="g3-6" aria-label="Image 6">
-        <input type="radio" name="gallery-3" id="g3-7" aria-label="Image 7">
-        <input type="radio" name="gallery-3" id="g3-8" aria-label="Image 8">
-        <input type="radio" name="gallery-3" id="g3-9" aria-label="Image 9">
-
-        <div class="gallery-view">
-          <img src="Pitt Deck01.jpg" alt="Pitt Football design deck, slide 1">
-          <img src="Pitt Deck02.jpg" alt="Pitt Football design deck, slide 2">
-          <img src="Pitt Deck03.jpg" alt="Pitt Football design deck, slide 3">
-          <img src="Pitt Deck04.jpg" alt="Pitt Football design deck, slide 4">
-          <img src="Pitt Deck05.jpg" alt="Pitt Football design deck, slide 5">
-          <img src="Pitt Deck06.jpg" alt="Pitt Football design deck, slide 6">
-          <img src="Pitt Deck07.jpg" alt="Pitt Football design deck, slide 7">
-          <img src="Pitt Deck08.jpg" alt="Pitt Football design deck, slide 8">
-          <img src="Pitt Deck09.jpg" alt="Pitt Football design deck, slide 9">
-        </div>
-
-        <div class="gallery-thumbs">
-          <label for="g3-1"><img src="Pitt Deck01.jpg" alt=""></label>
-          <label for="g3-2"><img src="Pitt Deck02.jpg" alt=""></label>
-          <label for="g3-3"><img src="Pitt Deck03.jpg" alt=""></label>
-          <label for="g3-4"><img src="Pitt Deck04.jpg" alt=""></label>
-          <label for="g3-5"><img src="Pitt Deck05.jpg" alt=""></label>
-          <label for="g3-6"><img src="Pitt Deck06.jpg" alt=""></label>
-          <label for="g3-7"><img src="Pitt Deck07.jpg" alt=""></label>
-          <label for="g3-8"><img src="Pitt Deck08.jpg" alt=""></label>
-          <label for="g3-9"><img src="Pitt Deck09.jpg" alt=""></label>
-        </div>
-      </div>
-    </article>
-  </div>
-
-  <!-- CLASS 4 -->
-  <div class="modal" id="class-4">
-    <a class="backdrop" href="#ux" aria-label="Close"></a>
-    <article class="modal-box">
-      <a class="close" href="#ux" aria-label="Close">&times;</a>
-      <h3>AFV Travel Agency Website</h3>
-      <dl class="meta">
-        <dt>Course</dt><dd>Database Management Concepts and Applications</dd>
-        <dt>Role</dt><dd>Database manager (group project)</dd>
-        <dt>Tools</dt><dd>MySQL, Python</dd>
-      </dl>
-      <p>This final group project was conducted for my Database Management Concepts and Applications class at the University of Pittsburgh. We were tasked with creating an online travel agency website from scratch. In this project I took on the role of database manager.</p>
-      <p>I created, populated, and implemented the database into our travel agency website. While my other group members focused on designing the website, I also assisted with completing our final report and documentation.</p>
-
-      <div class="gallery">
-        <input type="radio" name="gallery-4" id="g4-1" checked aria-label="Image 1">
-        <input type="radio" name="gallery-4" id="g4-2" aria-label="Image 2">
-        <input type="radio" name="gallery-4" id="g4-3" aria-label="Image 3">
-        <input type="radio" name="gallery-4" id="g4-4" aria-label="Image 4">
-        <input type="radio" name="gallery-4" id="g4-5" aria-label="Image 5">
-        <input type="radio" name="gallery-4" id="g4-6" aria-label="Image 6">
-        <input type="radio" name="gallery-4" id="g4-7" aria-label="Image 7">
-        <input type="radio" name="gallery-4" id="g4-8" aria-label="Image 8">
-        <input type="radio" name="gallery-4" id="g4-9" aria-label="Image 9">
-        <input type="radio" name="gallery-4" id="g4-10" aria-label="Image 10">
-
-        <div class="gallery-view">
-          <img src="DBCreate.png" alt="Database creation process screenshot">
-          <img src="DBPopulate.png" alt="Database population process screenshot">
-          <img src="AFV1.png" alt="Home page of the AFV Travel Agency website">
-          <img src="AFV2.png" alt="User profile page of the AFV Travel Agency website">
-          <img src="AFV3.png" alt="Budget page of the AFV Travel Agency website">
-          <img src="AFV4.png" alt="Search results page of the AFV Travel Agency website">
-          <img src="AFV5.png" alt="Hotels page of the AFV Travel Agency website">
-          <img src="AFV6.png" alt="Activities page of the AFV Travel Agency website">
-          <img src="AFV7.png" alt="Create package button of the AFV Travel Agency website">
-          <img src="AFV8.png" alt="Checkout page of the AFV Travel Agency website">
-        </div>
-
-        <div class="gallery-thumbs">
-          <label for="g4-1"><img src="DBCreate.png" alt=""></label>
-          <label for="g4-2"><img src="DBPopulate.png" alt=""></label>
-          <label for="g4-3"><img src="AFV1.png" alt=""></label>
-          <label for="g4-4"><img src="AFV2.png" alt=""></label>
-          <label for="g4-5"><img src="AFV3.png" alt=""></label>
-          <label for="g4-6"><img src="AFV4.png" alt=""></label>
-          <label for="g4-7"><img src="AFV5.png" alt=""></label>
-          <label for="g4-8"><img src="AFV6.png" alt=""></label>
-          <label for="g4-9"><img src="AFV7.png" alt=""></label>
-          <label for="g4-10"><img src="AFV8.png" alt=""></label>
-        </div>
-      </div>
-    </article>
-  </div>
-
-  <!-- CLASS 5 -->
-  <div class="modal" id="class-5">
-    <a class="backdrop" href="#ux" aria-label="Close"></a>
-    <article class="modal-box">
-      <a class="close" href="#ux" aria-label="Close">&times;</a>
-      <h3>Pitt Plugged: A Campus-Based Music App</h3>
-      <dl class="meta">
-        <dt>Course</dt><dd>Human Centered Systems</dd>
-        <dt>Role</dt><dd>Project manager and visual design support (group project)</dd>
-        <dt>Tools</dt><dd>Figma</dd>
-      </dl>
-      <p>This final group project was conducted for my Human Centered Systems class at the University of Pittsburgh. We were tasked with creating an app of our choosing, and we decided to create a campus-based music sharing app.</p>
-      <p>For this project I took on the role of project manager. I outlined the times we would meet for discussions, created our presentation slides, and assisted with the visual design of the app. I also conducted various interviews and user tests and ran simulations to weed out any bugs.</p>
-
-      <div class="gallery">
-        <input type="radio" name="gallery-5" id="g5-1" checked aria-label="Image 1">
-        <input type="radio" name="gallery-5" id="g5-2" aria-label="Image 2">
-        <input type="radio" name="gallery-5" id="g5-3" aria-label="Image 3">
-        <input type="radio" name="gallery-5" id="g5-4" aria-label="Image 4">
-        <input type="radio" name="gallery-5" id="g5-5" aria-label="Image 5">
-        <input type="radio" name="gallery-5" id="g5-6" aria-label="Image 6">
-        <input type="radio" name="gallery-5" id="g5-7" aria-label="Image 7">
-
-        <div class="gallery-view">
-          <img src="PPHome.png" alt="Pitt Plugged home screen">
-          <img src="PPMain.png" alt="Pitt Plugged main screen">
-          <img src="PPPost.png" alt="Pitt Plugged post screen">
-          <img src="PPBand.png" alt="Pitt Plugged band page">
-          <img src="PPFriend.png" alt="Pitt Plugged friends screen">
-          <img src="PPProfile.png" alt="Pitt Plugged profile screen">
-          <img src="PPHelp.png" alt="Pitt Plugged help screen">
-        </div>
-
-        <div class="gallery-thumbs">
-          <label for="g5-1"><img src="PPHome.png" alt=""></label>
-          <label for="g5-2"><img src="PPMain.png" alt=""></label>
-          <label for="g5-3"><img src="PPPost.png" alt=""></label>
-          <label for="g5-4"><img src="PPBand.png" alt=""></label>
-          <label for="g5-5"><img src="PPFriend.png" alt=""></label>
-          <label for="g5-6"><img src="PPProfile.png" alt=""></label>
-          <label for="g5-7"><img src="PPHelp.png" alt=""></label>
-        </div>
-      </div>
-    </article>
-  </div>
-
-  <!-- CLASS 6 -->
-  <div class="modal" id="class-6">
-    <a class="backdrop" href="#brand" aria-label="Close"></a>
-    <article class="modal-box">
-      <a class="close" href="#brand" aria-label="Close">&times;</a>
-      <h3>The Oakland Underground Battle of the Bands</h3>
-      <dl class="meta">
-        <dt>Course</dt><dd>Digital Branding and Design</dd>
-        <dt>Role</dt><dd>Designer</dd>
-        <dt>Tools</dt><dd>Photoshop</dd>
-      </dl>
-      <p>For my first project in my Digital Branding and Design class at the University of Pittsburgh this semester, I was tasked with creating a poster and social media post design for a fake campus event.</p>
-      <p>This process involved making a creative brief for my client, designing the poster and social media post with peer feedback, and creating and presenting a pitch presentation.</p>
-      <img src="PittPunkPoster.png" alt="Battle of the Bands poster">
-      <img src="PittPunkPost.png" alt="Battle of the Bands social media post">
-    </article>
-  </div>
-
-  <!-- CLASS 7 -->
-  <div class="modal" id="class-7">
-    <a class="backdrop" href="#brand" aria-label="Close"></a>
-    <article class="modal-box">
-      <a class="close" href="#brand" aria-label="Close">&times;</a>
-      <h3>Capstone Project: Mr. Pickleball</h3>
-      <dl class="meta">
-        <dt>Course</dt><dd>Senior capstone, in progress</dd>
-        <dt>Role</dt><dd>Designer</dd>
-        <dt>Tools</dt><dd>Illustrator, Photoshop, InDesign</dd>
-      </dl>
-      <p>For my ongoing senior capstone project, I have decided to create a fake pickleball brand. I am creating the entire brand from scratch to cover any topics in graphic design that my previous classes may not have taught.</p>
-      <p>This project began with making a creative brief to outline what my brand, Mr. Pickleball, would be. Next I began designing the brand identity through colors, themes, and logo creation, finishing with a brand style guide. After establishing the branding, I moved on to packaging design.</p>
-      <p>Future work with Mr. Pickleball will include social media, advertising, creating brand items for a fake tabling event, website design, and a final pitch presentation.</p>
-      <p>Featured here is my current work toward the project.</p>
-
-      <div class="gallery">
-        <input type="radio" name="gallery-7" id="g7-1" checked aria-label="Image 1">
-        <input type="radio" name="gallery-7" id="g7-2" aria-label="Image 2">
-        <input type="radio" name="gallery-7" id="g7-3" aria-label="Image 3">
-        <input type="radio" name="gallery-7" id="g7-4" aria-label="Image 4">
-        <input type="radio" name="gallery-7" id="g7-5" aria-label="Image 5">
-        <input type="radio" name="gallery-7" id="g7-6" aria-label="Image 6">
-        <input type="radio" name="gallery-7" id="g7-7" aria-label="Image 7">
-        <input type="radio" name="gallery-7" id="g7-8" aria-label="Image 8">
-        <input type="radio" name="gallery-7" id="g7-9" aria-label="Image 9">
-
-        <div class="gallery-view">
-          <img src="Mr.P Green No Bg.png" alt="Mr. Pickleball green logo">
-          <img src="Mr.P Purple.png" alt="Mr. Pickleball purple logo">
-          <img src="Mr.P Concept.png" alt="Mr. Pickleball concept mascot design">
-          <img src="Pickleball Box.png" alt="Mr. Pickleball packaging box">
-          <img src="Pickleball box Swapped Colors.png" alt="Mr. Pickleball packaging box in swapped colors">
-          <img src="PaddleDesigns.png" alt="Mr. Pickleball paddle design 1">
-          <img src="PaddleDesigns1b.png" alt="Mr. Pickleball paddle design 1, alternate colors">
-          <img src="PaddleDesigns2.png" alt="Mr. Pickleball paddle design 2">
-          <img src="PaddleDesigns2b.png" alt="Mr. Pickleball paddle design 2, alternate colors">
-        </div>
-
-        <div class="gallery-thumbs">
-          <label for="g7-1"><img src="Mr.P Green No Bg.png" alt=""></label>
-          <label for="g7-2"><img src="Mr.P Purple.png" alt=""></label>
-          <label for="g7-3"><img src="Mr.P Concept.png" alt=""></label>
-          <label for="g7-4"><img src="Pickleball Box.png" alt=""></label>
-          <label for="g7-5"><img src="Pickleball box Swapped Colors.png" alt=""></label>
-          <label for="g7-6"><img src="PaddleDesigns.png" alt=""></label>
-          <label for="g7-7"><img src="PaddleDesigns1b.png" alt=""></label>
-          <label for="g7-8"><img src="PaddleDesigns2.png" alt=""></label>
-          <label for="g7-9"><img src="PaddleDesigns2b.png" alt=""></label>
-          
-        </div>
-      </div>
-    </article>
-  </div>
-
+  <script src="site-data.js"></script>
+  <script src="site.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
