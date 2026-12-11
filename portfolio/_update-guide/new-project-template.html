@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<!--
+  NEW PROJECT PAGE TEMPLATE
+  =========================
+  1. Copy this file into the  projects  folder and rename it, e.g.  my-new-project.html
+     (use lowercase letters and dashes, no spaces).
+  2. Go through the file top to bottom and change everything marked EDIT.
+     Yellow [bracketed] text on the page is a reminder of something to fill in.
+  3. Add the project to  site-data.js  so it shows on the home page and in the menus.
+  Full steps: HOW-TO-UPDATE.md
+
+  You do NOT need to touch the menus, footer, "Next" button, side menu, or gallery.
+  They build themselves.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex"><!-- EDIT: delete this line in your copy -->
+
+  <!-- EDIT: page title, short description, and the picture used when the link is shared -->
+  <title>PROJECT NAME | Alyssa Jacoby</title>
+  <meta name="description" content="One sentence that says what this project is.">
+  <meta property="og:title" content="PROJECT NAME | Alyssa Jacoby">
+  <meta property="og:description" content="One sentence that says what this project is.">
+  <meta property="og:image" content="../_update-guide/placeholder.svg"><!-- EDIT: ../images/your-project.webp -->
+  <meta property="og:type" content="article">
+  <link rel="icon" type="image/png" href="../JacobyDesignIcon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Montserrat+Alternates:wght@300;400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../projects/project.css">
+</head>
+<body id="top" class="case" data-root="../">
+
+  <header class="site-header">
+    <a class="logo" href="../index.html" aria-label="Jacoby Design, home">
+      <img src="../images/jd-logo.png" alt="">
+    </a>
+    <nav aria-label="Main">
+      <a href="../index.html#about">About</a>
+    </nav>
+  </header>
+
+  <main class="stage">
+
+    <!-- ============ TOP OF THE PAGE ============ -->
+    <header class="case-hero">
+      <picture><source media="(max-width: 1099px)" srcset="../images/squiggle-orange-blue-low.webp"><img class="squiggle reveal-rtl sq-hero" src="../images/squiggle-orange-blue.webp" alt=""></picture>
+      <div class="case-hero-text">
+        <a class="back-link" href="../index.html#work">All work</a>
+        <h1>PROJECT NAME</h1><!-- EDIT -->
+        <p class="lede">One or two sentences that sum up the project.</p><!-- EDIT -->
+
+        <!-- EDIT: change the words on the right. Add or delete rows freely (each row is a <dt> and a <dd>). -->
+        <dl class="meta">
+          <dt>Project</dt><dd>Class project, internship, client work, personal concept...</dd>
+          <dt>Role</dt><dd>Designer</dd>
+          <dt>Tools</dt><dd>Illustrator, Photoshop, InDesign</dd>
+          <dt>Timeline</dt><dd>Fall Semester 2026</dd>
+          <dt>Deliverables</dt><dd>What you made</dd>
+        </dl>
+
+        <div class="case-actions" hidden><button type="button" class="pill pill-green" data-gallery-open>View gallery</button></div>
+
+        <!-- Class projects and anything about a real team or brand you do not work for: keep this box
+             and fill in the name. For client work or your own concepts, delete the whole <p> below. -->
+        <p class="disclaimer"><strong>Class project and unofficial concept.</strong> Not affiliated with or endorsed by NAME OF THE TEAM OR BRAND.</p>
+      </div>
+
+      <!-- EDIT: the picture beside the title (a square image, about 1200 x 1200) -->
+      <img class="case-hero-img" src="../_update-guide/placeholder.svg" width="1200" height="1200"
+           alt="Describe the picture in one sentence for people who cannot see it.">
+    </header>
+
+    <!-- ============ THE SECTIONS ============
+         Each <section> becomes an item in the side menu automatically (it uses the <h2> as the name).
+         Delete a section you do not need, or copy one to add another. -->
+    <div class="case-layout">
+      <div class="case-content">
+
+        <section class="block narrow">
+          <h2>Overview</h2>
+          <p class="big">The one or two sentences you want people to read first.</p>
+          <p>More detail if you need it. For unofficial work, say so here.</p>
+        </section>
+
+        <section class="block narrow">
+          <h2>The brief</h2>
+          <!-- If you have the assignment or the client's request in their own words, quote it: -->
+          <blockquote class="brief-quote"><strong>The assignment:</strong> &ldquo;Paste the assignment or client request here.&rdquo;</blockquote>
+          <!-- A yellow reminder to yourself (shows highlighted on the page until you replace it): -->
+          <p><span class="todo">[Add one or two sentences about the brief.]</span></p>
+        </section>
+
+        <section class="block narrow">
+          <h2>Process</h2>
+          <p>How you got from the brief to the finished work.</p>
+        </section>
+
+        <section class="block narrow">
+          <h2>Design decisions</h2>
+          <p>Why you made the choices you did.</p>
+        </section>
+
+        <!-- ============ THE WORK ============
+             Pick the picture layouts you want below. Delete the ones you do not use.
+             Every picture here opens in the gallery when clicked. Always fill in alt="" with a short description. -->
+        <section class="block">
+          <h2>Final work</h2>
+
+          <!-- LAYOUT 1: one big picture -->
+          <figure class="wide">
+            <img src="../_update-guide/placeholder.svg" alt="Describe this picture." loading="lazy">
+            <figcaption>Optional caption under the picture.</figcaption>
+          </figure>
+
+          <!-- LAYOUT 2: two pictures side by side -->
+          <div class="grid-2">
+            <figure><img src="../_update-guide/placeholder.svg" alt="Describe this picture." loading="lazy"></figure>
+            <figure><img src="../_update-guide/placeholder.svg" alt="Describe this picture." loading="lazy"></figure>
+          </div>
+
+          <!-- LAYOUT 3: a row of social posts (n3, n4, or n5 = how many fit across). Add more <li> lines for more posts. -->
+          <h3 data-toc>A smaller heading inside this section</h3><!-- the data-toc part also lists it in the side menu; remove it if you do not want that -->
+          <ul class="post-grid n4">
+            <li><img src="../_update-guide/placeholder.svg" alt="Describe this post." loading="lazy"></li>
+            <li><img src="../_update-guide/placeholder.svg" alt="Describe this post." loading="lazy"></li>
+            <li><img src="../_update-guide/placeholder.svg" alt="Describe this post." loading="lazy"></li>
+            <li><img src="../_update-guide/placeholder.svg" alt="Describe this post." loading="lazy"></li>
+          </ul>
+
+          <!-- LAYOUT 4: a logo on a white card -->
+          <div class="panel logo-panel">
+            <img src="../_update-guide/placeholder.svg" alt="Describe the logo." loading="lazy">
+          </div>
+
+          <!-- LAYOUT 5: a video (put the .mp4 in the media folder; the poster is the still shown before play) -->
+          <div class="video-row">
+            <video controls playsinline preload="metadata" poster="../_update-guide/placeholder.svg" aria-label="Describe the video">
+              <source src="../media/your-video.mp4" type="video/mp4">
+            </video>
+            <div>
+              <h4>Video title</h4>
+              <p>One sentence about the video.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="block narrow">
+          <h2>What I learned</h2>
+          <p>Two or three sentences in your own words.</p>
+        </section>
+
+      </div>
+    </div>
+
+    <nav class="case-nav" aria-label="Project navigation">
+      <img class="squiggle reveal-ltr sq-end" data-reveal-on-view src="../images/squiggle-red-green.webp" alt="">
+      <a class="pill pill-blue" href="../index.html#work">Back to all work</a>
+      <a class="pill pill-green" data-next href="#" hidden>Next project</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <a class="logo" href="../index.html" aria-label="Jacoby Design, home">
+      <img src="../images/jd-logo.png" alt="">
+    </a>
+    <ul class="footer-links"></ul>
+  </footer>
+
+  <script src="../site-data.js"></script>
+  <script src="../site.js"></script>
+  <script src="../script.js"></script>
+  <script src="../projects/case.js"></script>
+</body>
+</html>

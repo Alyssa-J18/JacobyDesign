@@ -1,0 +1,2 @@
+# Read by Cloudflare. Keeps your private update guide from being browsable on the live site.
+/_update-guide/*  /  302
